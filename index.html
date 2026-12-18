@@ -3,36 +3,154 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Каталог товаров</title>
+  <meta name="description" content="ShopProject — учебный интернет-магазин: стартовая страница, подборка популярных товаров и форма заявки.">
+  <title>Учебный интернет-магазин — ShopProject</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header>
-    <h1>Учебный интернет-магазин</h1>
+    <div class="site-header">
+      <a class="site-logo" href="index.html" aria-label="ShopProject — на главную">
+        <span class="site-logo__mark" aria-hidden="true">S</span>
+        <span class="site-logo__text" aria-hidden="true">Shop<span class="site-logo__accent">Project</span></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li><a href="index.html" aria-current="page">Главная</a></li>
+          <li><a href="#popular">Популярные товары</a></li>
+          <li><a href="#advantages">Преимущества</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <section>
-      <h2>Главная страница проекта</h2>
-      <p>
-        Это стартовая страница учебного frontend-проекта.
-        В дальнейшем здесь будет разработан многостраничный сайт
-        интернет-магазина или каталога услуг.
-      </p>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__content">
+        <p class="hero__eyebrow">Учебный проект · витрина 2026</p>
+        <h1 id="hero-title">Учебный интернет-магазин</h1>
+        <p class="hero__lead">
+          Это стартовая страница учебного frontend-проекта.
+          В дальнейшем на её основе будет разработан многостраничный сайт
+          интернет-магазина или каталога услуг.
+        </p>
+        <div class="hero__actions">
+          <a class="button" href="#popular">
+            Перейти к товарам
+            <span class="button__arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="button button--ghost" href="#advantages">О проекте</a>
+        </div>
+      </div>
+
+      <div class="hero__visual" aria-hidden="true">
+        <figure class="hero__feature">
+          <div class="hero__feature-media">
+            <img src="images/product-headphones.svg" alt="" width="800" height="600">
+          </div>
+          <figcaption class="hero__feature-caption">
+            <div>
+              <span class="hero__feature-label">В подборке</span>
+              <strong>Наушники Aura One</strong>
+            </div>
+            <span class="hero__price">4 990 ₽</span>
+          </figcaption>
+        </figure>
+        <span class="hero__chip hero__chip--top">Беспроводные</span>
+        <span class="hero__chip hero__chip--bottom">до 30 часов работы</span>
+      </div>
     </section>
 
-    <section>
-      <h2>О проекте</h2>
-      <p>
-        В рамках данного проекта будет разработан многостраничный сайт
-        интернет-магазина или каталога услуг. Проект будет постепенно
-        расширяться на следующих практических занятиях.
-      </p>
+    <section class="section" id="advantages" aria-labelledby="advantages-title">
+      <div class="section__heading">
+        <div>
+          <p class="section__eyebrow">Основы проекта</p>
+          <h2 id="advantages-title">Преимущества проекта</h2>
+        </div>
+        <p class="section__note">Четыре принципа, на которых строится учебная витрина.</p>
+      </div>
+
+      <ul class="advantages-list">
+        <li>Понятная HTML-структура</li>
+        <li>Семантические блоки страницы</li>
+        <li>Подключение внешнего CSS-файла</li>
+        <li>Подготовка к разработке многостраничного сайта</li>
+      </ul>
     </section>
+
+    <section class="section" id="popular" aria-labelledby="popular-title">
+      <div class="section__heading">
+        <div>
+          <p class="section__eyebrow">Витрина</p>
+          <h2 id="popular-title">Популярные товары</h2>
+        </div>
+        <p class="section__note">Три предмета, которые помогают учиться и работать с удовольствием.</p>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="images/product-headphones.svg" alt="Беспроводные наушники Aura One" width="800" height="600">
+            <span class="product-card__badge">Хит</span>
+          </div>
+          <div class="product-card__body">
+            <p class="product-card__category">Аудио</p>
+            <h3>Наушники Aura One</h3>
+            <p class="product-card__description">Мягкие амбушюры, чистый звук и до 30 часов автономности.</p>
+            <p class="product-card__price"><span class="product-card__price-label">Цена:</span> 4 990 руб.</p>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="images/product-keyboard.svg" alt="Механическая клавиатура KeyLite 75" width="800" height="600">
+            <span class="product-card__badge">Новинка</span>
+          </div>
+          <div class="product-card__body">
+            <p class="product-card__category">Рабочее место</p>
+            <h3>Клавиатура KeyLite 75</h3>
+            <p class="product-card__description">Компактный механический корпус и приятная печать для учёбы и работы.</p>
+            <p class="product-card__price"><span class="product-card__price-label">Цена:</span> 6 490 руб.</p>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="images/product-lamp.svg" alt="Настольная лампа Lumo Mini" width="800" height="600">
+            <span class="product-card__badge">Для стола</span>
+          </div>
+          <div class="product-card__body">
+            <p class="product-card__category">Освещение</p>
+            <h3>Лампа Lumo Mini</h3>
+            <p class="product-card__description">Три сценария света и плавная регулировка яркости для рабочего стола.</p>
+            <p class="product-card__price"><span class="product-card__price-label">Цена:</span> 2 990 руб.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <aside class="aside-info" aria-labelledby="students-title">
+      <p class="aside-info__eyebrow">Заглянем в будущее</p>
+      <h2 id="students-title">Информация для студентов</h2>
+      <p class="aside-info__text">
+        На следующих практических занятиях этот проект будет расширяться:
+        появятся формы, модальное окно, дополнительные страницы, Flex/Grid,
+        БЭМ-структура и адаптивная версия сайта.
+      </p>
+    </aside>
   </main>
 
-  <footer>
-    <p>&copy; 2026 Учебный проект</p>
+  <footer id="contacts">
+    <div class="site-footer">
+      <div class="site-footer__brand">
+        <span class="site-footer__name">ShopProject</span>
+        <p>&copy; 2026 Учебный проект. Все права защищены.</p>
+      </div>
+      <p class="site-footer__discipline">Дисциплина: Фронтенд и бэкенд разработка</p>
+    </div>
   </footer>
 </body>
 </html>
